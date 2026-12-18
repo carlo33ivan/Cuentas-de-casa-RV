@@ -1,6 +1,6 @@
 // Service worker: la app abre sin conexión y se actualiza sola cuando hay internet.
 // Sube el número de versión cuando cambies archivos.
-const V = 'cuentas-casa-v2';
+const V = 'cuentas-casa-v3';
 const FONTS = 'cuentas-casa-fonts';
 const SHELL = ['./', './index.html', './app.js', './sync.js', './supabase-config.js', './vendor/supabase.js',
   './manifest.webmanifest', './icons/cc-192.png', './icons/cc-512.png', './icons/cc-apple-180.png', './icons/cc-logo.png'];

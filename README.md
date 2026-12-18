@@ -12,10 +12,11 @@ Usa **el mismo proyecto de Supabase y el mismo hogar que Menú de Casa RV**: si 
 - **Saldo** arriba, siempre: “Ana te debe $X”, “Le debes a Ana $X” o “Están a mano 🤝”.
 - **Saldar cuentas**: registra la transferencia o el efectivo que uno le da al otro (sugiere el monto exacto para quedar a mano).
 - Toca cualquier movimiento para **editarlo o borrarlo** (con “Deshacer”).
+- **Ahorro** (pestaña de arriba): varios ahorros con meta opcional (vacaciones, emergencias…). Cada aportación dice quién puso el dinero y de quién es; si es “de los dos”, la mitad entra al saldo de gastos como deuda. Muestra cuánto es de cada quien y el avance a la meta.
 - **Resumen del mes**: total, lo que pagó cada quien y por categoría. La categoría se adivina sola por la descripción.
 - **Ajustes** (engrane): nombres, de quién es este teléfono, invitación, respaldo en CSV.
 
-Todo en pesos mexicanos; los montos se guardan en centavos para que nunca se descuadren las sumas.
+Colores azul y crema; el modo noche se activa solo cuando el celular está en modo oscuro. Todo en pesos mexicanos; los montos se guardan en centavos para que nunca se descuadren las sumas.
 
 ## Archivos
 - `index.html` — interfaz y estilos
